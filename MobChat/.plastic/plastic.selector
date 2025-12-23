@@ -1,0 +1,3 @@
+repository "MobChat/MobChat@10171544709268@cloud"
+  path "/"
+    smartbranch "/main"
