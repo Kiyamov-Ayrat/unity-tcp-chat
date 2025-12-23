@@ -1,0 +1,14 @@
+D:\C#_Project\ServerUnity\bin\Debug\net10.0\ServerUnity.exe
+D:\C#_Project\ServerUnity\bin\Debug\net10.0\ServerUnity.deps.json
+D:\C#_Project\ServerUnity\bin\Debug\net10.0\ServerUnity.runtimeconfig.json
+D:\C#_Project\ServerUnity\bin\Debug\net10.0\ServerUnity.dll
+D:\C#_Project\ServerUnity\bin\Debug\net10.0\ServerUnity.pdb
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ServerUnity.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ServerUnity.AssemblyInfoInputs.cache
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ServerUnity.AssemblyInfo.cs
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ServerUnity.csproj.CoreCompileInputs.cache
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ServerUnity.dll
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\refint\ServerUnity.dll
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ServerUnity.pdb
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ServerUnity.genruntimeconfig.cache
+D:\C#_Project\ServerUnity\obj\Debug\net10.0\ref\ServerUnity.dll
